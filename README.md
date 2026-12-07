@@ -18,9 +18,16 @@ Student developer building practical software, from offline test selection to cr
 
 ---
 
+### Achievements
+
+**AI Challenge** — Main Stage participant in the international youth AI competition.<br/>
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/bocchisad/badge.svg)](https://hub.xerj.org/contributors/bocchisad)
+
+---
+
 ### Projects
 
-#### TestPilot
+#### [TestPilot](https://github.com/bocchisad/TestPilot)
 
 *Developer tooling · In progress*
 
@@ -32,7 +39,7 @@ Offline toolkit for ranking tests after a code change. It brings together a Rust
 
 ---
 
-#### Handwriting Studio
+#### [Handwriting Studio](https://github.com/bocchisad/handwriting-studio/tree/codex/m1-profile-geometry)
 
 *Creative software · In progress*
 
@@ -44,7 +51,7 @@ Native C++23 and Qt studio for designing SVG handwriting profiles and composing 
 
 ---
 
-#### screen-stream
+#### [screen-stream](https://github.com/bocchisad/screen-stream)
 
 *Real-time systems · Go · WebRTC*
 
@@ -56,7 +63,7 @@ Low-latency peer-to-peer screen streaming for macOS, Linux, and Windows. Uses a 
 
 ---
 
-#### cv-desk
+#### [cv-desk](https://github.com/bocchisad/cv-desk)
 
 *Computer vision · macOS*
 
@@ -78,15 +85,38 @@ Menu-bar app that turns hand gestures into Mac controls, with per-app profiles.
 
 ### Toolbox
 
-**Languages:** Rust · C++23 · Go · Python · JavaScript<br/>
-**Tools:** Qt · pytest · FastAPI · CatBoost · MediaPipe · OpenCV · WebRTC · Docker
+**Languages**<br/>
+![Rust](https://img.shields.io/badge/Rust-CE422B.svg?style=flat-square&logo=rust&logoColor=white)
+![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C.svg?style=flat-square&logo=cplusplus&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8.svg?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB.svg?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=flat-square&logo=javascript&logoColor=black)
+
+**Machine learning & computer vision**<br/>
+![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00.svg?style=flat-square)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7.svg?style=flat-square&logo=google&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8.svg?style=flat-square&logo=opencv&logoColor=white)
+
+**Frameworks & realtime**<br/>
+![Qt 6](https://img.shields.io/badge/Qt-6-41CD52.svg?style=flat-square&logo=qt&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC.svg?style=flat-square&logo=pytest&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688.svg?style=flat-square&logo=fastapi&logoColor=white)
+![WebRTC](https://img.shields.io/badge/WebRTC-333333.svg?style=flat-square&logo=webrtc&logoColor=white)
+
+**Tools**<br/>
+![Docker](https://img.shields.io/badge/Docker-2496ED.svg?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032.svg?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-### Achievements
+### GitHub language stats
 
-**AI Challenge** — Main Stage participant in the international youth AI competition.<br/>
-[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/bocchisad/badge.svg)](https://hub.xerj.org/contributors/bocchisad)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=bocchisad&layout=compact&hide_border=true&langs_count=8&theme=transparent&title_color=FFFFFF&text_color=E6EDF3&v=4" />
+    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=bocchisad&layout=compact&hide_border=true&langs_count=8&theme=transparent&title_color=24292F&text_color=24292F&v=4" alt="Top languages in bocchisad repositories" />
+  </picture>
+</div>
 
 ---
 
