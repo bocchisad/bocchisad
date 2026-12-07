@@ -1,99 +1,127 @@
 <div align="center">
-  <img src="./banner.webp" width="100%" style="height: auto; border-radius: 8px;" alt="Header Banner"/>
+  <img src="./banner.webp" width="100%" style="height: auto; border-radius: 8px;" alt="Header banner"/>
   <br/><br/>
   <a href="https://github.com/bocchisad">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hi!+I'm+bocchisad;ML+%2F+CV+%2B+Go+tools;Software+%7C+Data+%7C+Student" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi!+I'm+bocchisad;Developer+tools+%26+creative+software;Rust+%7C+C%2B%2B+%7C+Go+%7C+Python" alt="Hi! I'm bocchisad — developer tools and creative software"/>
   </a>
+  <br/><br/>
+  <a href="#current-work">Current work</a> ·
+  <a href="#selected-projects">Selected projects</a> ·
+  <a href="#tech-stack">Tech stack</a> ·
+  <a href="#contact">Contact</a>
 </div>
 
 <br/>
 
-### About & Experience
+### About
 
-* **Education:** High school student focused on ML, computer vision, and software engineering.
-* **Focus:** Real-time CV (MediaPipe / OpenCV), Python tooling, and small full-stack products.
-* **Also building:** Go networking & P2P — [`screen-stream`](https://github.com/bocchisad/screen-stream), [`bridge`](https://github.com/bocchisad/bridge); FastAPI services; WebRTC apps.
-* **Achievements:** **AI Challenge** — Participant in the Main Stage of the international youth AI competition.
+Student developer building practical software across test tooling, creative desktop apps, computer vision, and real-time systems. I enjoy turning technical ideas into useful tools, from offline test selection to editable vector artwork.
 
 ---
 
-### Featured projects
+### Current work
 
-**[cv-desk](https://github.com/bocchisad/cv-desk)** — control your Mac desk with hand gestures.
+**[TestPilot](https://github.com/bocchisad/TestPilot)** — an offline toolkit for ranking tests after a code change. Includes a Rust CLI, pytest integration, model training, and a GitHub Action.
 
-macOS 13+ menu-bar app powered by **MediaPipe Hands**: play/pause, volume, Spaces, Mission Control, App Exposé, screenshots — mapped from a small deliberate gesture set, with per-app profiles.
-
-[![Repo](https://img.shields.io/badge/GitHub-cv--desk-181717?style=flat-square&logo=github)](https://github.com/bocchisad/cv-desk)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/bocchisad/cv-desk)
-[![Platform](https://img.shields.io/badge/macOS-13%2B-000000?style=flat-square&logo=apple&logoColor=white)](https://github.com/bocchisad/cv-desk)
-[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/bocchisad/badge.svg)](https://hub.xerj.org/contributors/bocchisad)
-
-**[bin2img-classifier](https://github.com/bocchisad/bin2img-classifier)** — binary visualizer & malware-family classifier.
-
-Turns executables into grayscale byteplots and thermal entropy heatmaps, extracts GLCM/LBP + section features, and classifies families with **CatBoost** — FastAPI UI, risk score / rules, history, Docker & CI.
-
-[![Repo](https://img.shields.io/badge/GitHub-bin2img--classifier-181717?style=flat-square&logo=github)](https://github.com/bocchisad/bin2img-classifier)
-[![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/bocchisad/bin2img-classifier)
-[![Stack](https://img.shields.io/badge/CatBoost%20%2B%20FastAPI-009688?style=flat-square)](https://github.com/bocchisad/bin2img-classifier)
-
-**[screen-stream](https://github.com/bocchisad/screen-stream)** — privacy-preserving low-latency P2P screen capture.
-
-Go + cgo + **pion WebRTC**: DirtyPacket / HW H.264 tracks, local hub (no cloud), TOFU identity pins, optional PII/OCR redaction. Capture via ScreenCaptureKit (macOS), PipeWire/X11 (Linux), DXGI (Windows).
-
-[![Repo](https://img.shields.io/badge/GitHub-screen--stream-181717?style=flat-square&logo=github)](https://github.com/bocchisad/screen-stream)
-[![Go](https://img.shields.io/badge/Go-1.22%2B-00ADD8?style=flat-square&logo=go&logoColor=white)](https://github.com/bocchisad/screen-stream)
-[![Stack](https://img.shields.io/badge/WebRTC%20%2B%20P2P-333333?style=flat-square&logo=webrtc&logoColor=white)](https://github.com/bocchisad/screen-stream)
+[![GitHub: TestPilot](https://img.shields.io/badge/GitHub-TestPilot-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/bocchisad/TestPilot)
+[![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white)](https://github.com/bocchisad/TestPilot)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/bocchisad/TestPilot)
+[![pytest plugin](https://img.shields.io/badge/pytest-plugin-0A9EDC?style=flat-square&logo=pytest&logoColor=white)](https://github.com/bocchisad/TestPilot)
+[![GitHub Action](https://img.shields.io/badge/CI-GitHub-Action-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/bocchisad/TestPilot)
 
 ---
 
-### Other projects
+**[Handwriting Studio](https://github.com/bocchisad/handwriting-studio/tree/codex/m1-profile-geometry)** — a native desktop studio for creating SVG handwriting profiles and composing editable, offline documents.
 
-**[bridge](https://github.com/bocchisad/bridge)** — Mac ↔ Linux file transfer over LAN / optional self-hosted relay (Go, CLI + tray, PIN pairing, E2E TLS).
-
-**[hand-draw](https://github.com/bocchisad/hand-draw)** — air-draw with webcam: MediaPipe Hands + Face, brushes, dual-hand palette, voice, symmetry.  
-[![Demo](https://img.shields.io/badge/Live_demo-Pages-0588C6?style=flat-square)](https://bocchisad.github.io/hand-draw/)
-
-**[Cipher](https://github.com/bocchisad/Cipher)** — serverless P2P messenger: WebRTC, AES-GCM E2EE, calls, encrypted history export.
-
-**[Minelink](https://github.com/bocchisad/Minelink)** — Minecraft LAN tunnel over the internet (Go + WebRTC, WS relay fallback).
-
-**[steam-price-parcer-api](https://github.com/bocchisad/steam-price-parcer-api)** — FastAPI Steam price tracker / history API.
-
-**[video-downloader](https://github.com/bocchisad/video-downloader)** — web video downloader (Express + yt-dlp backend, static frontend).
+[![GitHub: Handwriting Studio](https://img.shields.io/badge/GitHub-Handwriting--Studio-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/bocchisad/handwriting-studio/tree/codex/m1-profile-geometry)
+[![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://github.com/bocchisad/handwriting-studio/tree/codex/m1-profile-geometry)
+[![Qt 6](https://img.shields.io/badge/Qt-6-41CD52?style=flat-square&logo=qt&logoColor=white)](https://github.com/bocchisad/handwriting-studio/tree/codex/m1-profile-geometry)
+[![SVG](https://img.shields.io/badge/Format-SVG-FFB13B?style=flat-square)](https://github.com/bocchisad/handwriting-studio/tree/codex/m1-profile-geometry)
+[![Offline first](https://img.shields.io/badge/Runtime-Offline--first-39796B?style=flat-square)](https://github.com/bocchisad/handwriting-studio/tree/codex/m1-profile-geometry)
 
 ---
 
-### Tech Stack
+### Selected projects
+
+#### Computer vision & creative tools
+
+**[cv-desk](https://github.com/bocchisad/cv-desk)** — control macOS with hand gestures from the menu bar.
+
+[![GitHub: cv-desk](https://img.shields.io/badge/GitHub-cv--desk-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/bocchisad/cv-desk)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/bocchisad/cv-desk)
+[![macOS 13+](https://img.shields.io/badge/macOS-13%2B-000000?style=flat-square&logo=apple&logoColor=white)](https://github.com/bocchisad/cv-desk)
+
+---
+
+**[hand-draw](https://github.com/bocchisad/hand-draw)** — draw in the air with a webcam, using hand tracking, brushes, symmetry, and voice controls. [Live demo](https://bocchisad.github.io/hand-draw/)
+
+[![GitHub: hand-draw](https://img.shields.io/badge/GitHub-hand--draw-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/bocchisad/hand-draw)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://github.com/bocchisad/hand-draw)
+[![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)](https://github.com/bocchisad/hand-draw)
+[![Live demo](https://img.shields.io/badge/Live-Demo-0588C6?style=flat-square)](https://bocchisad.github.io/hand-draw/)
+
+---
+
+**[bin2img-classifier](https://github.com/bocchisad/bin2img-classifier)** — visualize executable byte patterns and classify malware families with CatBoost and FastAPI.
+
+[![GitHub: bin2img-classifier](https://img.shields.io/badge/GitHub-bin2img--classifier-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/bocchisad/bin2img-classifier)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/bocchisad/bin2img-classifier)
+[![CatBoost](https://img.shields.io/badge/ML-CatBoost-FFCC00?style=flat-square)](https://github.com/bocchisad/bin2img-classifier)
+[![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)](https://github.com/bocchisad/bin2img-classifier)
+
+---
+
+#### Systems & networking
+
+**[screen-stream](https://github.com/bocchisad/screen-stream)** — low-latency peer-to-peer screen streaming built with Go and WebRTC, with local connections and optional privacy controls.
+
+[![GitHub: screen-stream](https://img.shields.io/badge/GitHub-screen--stream-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/bocchisad/screen-stream)
+[![Go 1.22+](https://img.shields.io/badge/Go-1.22%2B-00ADD8?style=flat-square&logo=go&logoColor=white)](https://github.com/bocchisad/screen-stream)
+[![WebRTC](https://img.shields.io/badge/Realtime-WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)](https://github.com/bocchisad/screen-stream)
+[![P2P](https://img.shields.io/badge/Network-P2P-333333?style=flat-square)](https://github.com/bocchisad/screen-stream)
+
+---
+
+**[bridge](https://github.com/bocchisad/bridge)** — transfer files between macOS and Linux over a local network or an optional self-hosted relay.
+
+[![GitHub: bridge](https://img.shields.io/badge/GitHub-bridge-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/bocchisad/bridge)
+[![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)](https://github.com/bocchisad/bridge)
+[![E2E TLS](https://img.shields.io/badge/Transport-E2E--TLS-39796B?style=flat-square)](https://github.com/bocchisad/bridge)
+
+---
+
+### Tech stack
 
 **Languages**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 
-**Machine Learning & CV**
+![Rust](https://img.shields.io/badge/Rust-CE422B?style=flat-square&logo=rust&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Tools**
+
+![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![CatBoost](https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square)
-
-**Backend & Realtime**
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![WebRTC](https://img.shields.io/badge/WebRTC-333333?style=flat-square&logo=webrtc&logoColor=white)
-
-**Tools & OS**
-![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)
+
+---
+
+### Achievements
+
+**AI Challenge** — participant in the Main Stage of the international youth AI competition.
+
+[![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/bocchisad/badge.svg)](https://hub.xerj.org/contributors/bocchisad)
 
 ---
 
 ### Contact
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-bio-181717?style=flat-square&logo=github)](https://bocchisad.github.io/bio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-bio-181717?style=flat-square&logo=github&logoColor=white)](https://bocchisad.github.io/bio/)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/gothscum)
-[![GitHub](https://img.shields.io/badge/GitHub-bocchisad-181717?style=flat-square&logo=github)](https://github.com/bocchisad)
+[![GitHub](https://img.shields.io/badge/GitHub-bocchisad-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/bocchisad)
