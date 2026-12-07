@@ -29,9 +29,14 @@ Student developer building practical software, from offline test selection to cr
 
 #### [TestPilot](https://github.com/bocchisad/TestPilot)
 
-*Developer tooling · In progress*
+*Developer tooling · In progress · [Project site](https://bocchisad.github.io/TestPilot/)*
 
-Offline toolkit for ranking tests after a code change. It brings together a Rust CLI, test history, a pytest plugin, model training, and a GitHub Action for CI.
+Offline toolkit for selecting a budgeted set of tests after a code change.
+
+**Features**
+- Collects Git, JUnit, and pytest history locally in SQLite.
+- Ranks a budgeted test subset, with safe mode to keep broad runs when selection is uncertain.
+- Includes a pytest plugin, GitHub Action, and an optional LightGBM training pipeline.
 
 [![Rust](https://img.shields.io/badge/Rust-CE422B.svg?style=flat-square&logo=rust&logoColor=white)](https://github.com/bocchisad/TestPilot)
 [![pytest plugin](https://img.shields.io/badge/pytest-plugin-0A9EDC.svg?style=flat-square&logo=pytest&logoColor=white)](https://github.com/bocchisad/TestPilot)
@@ -43,7 +48,12 @@ Offline toolkit for ranking tests after a code change. It brings together a Rust
 
 *Creative software · In progress*
 
-Native C++23 and Qt studio for designing SVG handwriting profiles and composing editable, offline documents. Includes a vector glyph editor, multi-page layout, and SVG/PDF/PNG export.
+Native C++23 and Qt desktop studio for creating SVG handwriting profiles and editable documents offline.
+
+**Features**
+- Draw and edit SVG glyph paths, metrics, profile variants, and ligatures.
+- Compose multi-page documents and adjust individual placements in the preview.
+- Work locally and export pages as SVG, PDF, or PNG.
 
 [![C++23](https://img.shields.io/badge/C%2B%2B-23-00599C.svg?style=flat-square&logo=cplusplus&logoColor=white)](https://github.com/bocchisad/handwriting-studio/tree/codex/m1-profile-geometry)
 [![Qt 6](https://img.shields.io/badge/Qt-6-41CD52.svg?style=flat-square&logo=qt&logoColor=white)](https://github.com/bocchisad/handwriting-studio/tree/codex/m1-profile-geometry)
@@ -55,7 +65,12 @@ Native C++23 and Qt studio for designing SVG handwriting profiles and composing 
 
 *Real-time systems · Go · WebRTC*
 
-Low-latency peer-to-peer screen streaming for macOS, Linux, and Windows. Uses a local hub, with optional PII/OCR redaction.
+Low-latency peer-to-peer screen streamer built with Go and WebRTC.
+
+**Features**
+- Captures through native macOS, Linux, and Windows screen APIs.
+- Streams over a local WebRTC hub to one or more viewers; supports data-channel and hardware H.264 modes.
+- Can pin peer identities and optionally scan for PII/OCR patterns.
 
 [![Go](https://img.shields.io/badge/Go-00ADD8.svg?style=flat-square&logo=go&logoColor=white)](https://github.com/bocchisad/screen-stream)
 [![WebRTC](https://img.shields.io/badge/WebRTC-333333.svg?style=flat-square&logo=webrtc&logoColor=white)](https://github.com/bocchisad/screen-stream)
@@ -67,7 +82,12 @@ Low-latency peer-to-peer screen streaming for macOS, Linux, and Windows. Uses a 
 
 *Computer vision · macOS*
 
-Menu-bar app that turns hand gestures into Mac controls, with per-app profiles.
+macOS menu-bar app that turns hand gestures into system actions.
+
+**Features**
+- Maps gestures to media keys, volume, Mission Control, App Exposé, and desktop switching.
+- Uses per-app profiles to enable or disable action groups.
+- Saves a screenshot to the desktop with a gesture.
 
 [![Python](https://img.shields.io/badge/Python-3776AB.svg?style=flat-square&logo=python&logoColor=white)](https://github.com/bocchisad/cv-desk)
 [![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7.svg?style=flat-square&logo=google&logoColor=white)](https://github.com/bocchisad/cv-desk)
@@ -77,9 +97,9 @@ Menu-bar app that turns hand gestures into Mac controls, with per-app profiles.
 
 ### More projects
 
-- [bin2img-classifier](https://github.com/bocchisad/bin2img-classifier) — visualize executable byte patterns and classify malware families.
-- [bridge](https://github.com/bocchisad/bridge) — transfer files between macOS and Linux over a local network or optional self-hosted relay.
-- [hand-draw](https://github.com/bocchisad/hand-draw) — webcam air-drawing with hand tracking, symmetry, and voice controls. [Live demo](https://bocchisad.github.io/hand-draw/)
+- [bin2img-classifier](https://github.com/bocchisad/bin2img-classifier) — classify malware families from executable files. **Features:** PE/ELF/Mach-O parsing, entropy maps and GLCM/LBP features, CatBoost predictions with risk scoring and a FastAPI UI.
+- [bridge](https://github.com/bocchisad/bridge) — LAN-first file transfer between macOS and Linux. **Features:** mDNS discovery, PIN pairing, direct or relayed TLS, and CLI/menu/tray workflows for files and folders.
+- [hand-draw](https://github.com/bocchisad/hand-draw) — webcam drawing controlled with hand gestures. **Features:** dual-hand palette, layers and editing tools, face gestures, and optional voice commands. [Live demo](https://bocchisad.github.io/hand-draw/)
 
 ---
 
