@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.gif" width="100%" style="height: auto; border-radius: 8px;" alt="Animated profile banner"/>
+  <img src="./171378.gif" width="100%" style="height: auto; border-radius: 8px;" alt="Animated profile banner"/>
   <br/><br/>
   <a href="https://github.com/bocchisad">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Hi!+I'm+bocchisad" alt="Hi! I'm bocchisad"/>
